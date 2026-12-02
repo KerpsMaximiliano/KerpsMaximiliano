@@ -1,8 +1,8 @@
 ## Maximiliano Kerps
 
-**Tech Lead · Software Architect** — Angular, NestJS, Node.js, TypeScript
+**Tech Lead · Software Architect · Senior Full-Stack** — Angular, NestJS, Node.js, TypeScript
 
-Open to Tech Lead / Architect roles · Remote first · Entre Ríos, Argentina (GMT-3)
+Open to Tech Lead, Architect or Senior Full-Stack roles · Open to fully remote · Entre Ríos, Argentina (GMT-3)
 
 I design and lead web platforms. I specialize in stabilizing critical services and modernizing legacy systems without stopping operations.
 
